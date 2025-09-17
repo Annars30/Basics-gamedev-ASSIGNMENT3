@@ -1,2 +1,3 @@
+BAD PIGGIES
 Goal: acquire goods throught constructing a machine
 Rules: construct a "machine" with given spare parts and pass the route without collapsing.
